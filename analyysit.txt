@@ -1,0 +1,22 @@
+=== EVALUAATION YHTEENVETO ===
+
+Keskimääräinen groundedness: 97.44%
+Tuetut väitteet: 96.67%
+Ei tuetut väitteet: 3.33%
+
+
+
+Keskimääräinen kokonaislatenssi: 6038.89 ms
+Keskimääräinen retrieval-latenssi: 170.11 ms
+Keskimääräinen generointilatenssi: 3076.82 ms
+Keskimääräinen evaluointilatenssi: 2791.96 ms
+
+Keskimääräinen tokenkulutus: 1441.07
+Tokenkulutus yhteensä: 43232
+
+=== BASELINE ===
+
+Keskimääräinen kokonaislatenssi: 2957.31 ms
+Keskimääräinen retrieval-latenssi: 293.26 ms
+Keskimääräinen generointilatenssi: 2664.05 ms
+Keskimääräinen tokenkulutus: 652.30
